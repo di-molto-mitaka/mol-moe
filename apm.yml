@@ -4,3 +4,12 @@ description: mol.moe の開発・運用ルール
 targets:
   - codex
   - claude
+
+dependencies:
+  apm:
+    - git: https://github.com/di-molto-mitaka/apm-modules
+      path: common
+      ref: common-v0.0.1
+    - git: https://github.com/di-molto-mitaka/apm-modules
+      path: codex
+      ref: codex-v0.0.1
