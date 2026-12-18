@@ -10,5 +10,5 @@ applyTo: "**"
 - PR 本文に目的、変更内容、実際に行った確認と未確認事項を書く。画面に関わる変更はスマホ幅とデスクトップで操作を検証し、公開後は https://mol.moe/ から確認する。
 - GitHub Pages は main 直下を配信する。静的 HTML を使い、CSS、JavaScript、画像、SVG は個別のファイルに置く。ビルド不要の構成を保つ。
 - 白・水色・ピンクのライトモードを基本にする。タップ、ドラッグ、複数指、動きの軽減設定、WebGL 非対応時の動作に配慮する。
-- README はドメイン名、読み方、別資料へのリンクだけに絞る。サブドメインとサブパスは docs/domains.md で説明する。運用ルールの原本はこのファイルとし、Microsoft Agent Package Manager (APM) で管理する。
+- README はドメイン名、読み方、所有者の紹介、GitHub ID、別資料へのリンクだけに絞る。サブドメインとサブパスは docs/domains.md で説明する。運用ルールの原本はこのファイルとし、Microsoft Agent Package Manager (APM) で管理する。
 - DNS、レジストラ、アカウント設定の変更や費用が発生する操作には、ユーザーの明示的な指示が必要。
