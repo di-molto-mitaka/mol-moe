@@ -1,0 +1,40 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  background: #faf8f5;
+  color: #24232a;
+}
+
+body {
+  min-block-size: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+}
+
+main {
+  padding: 2rem;
+  text-align: center;
+}
+
+h1 {
+  margin: 0.75rem 0 0;
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  line-height: 1.1;
+}
+
+p {
+  margin: 0.75rem 0 0;
+  color: #595760;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    background: #1f1d24;
+    color: #f7f5fa;
+  }
+
+  p {
+    color: #c9c3d0;
+  }
+}
