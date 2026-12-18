@@ -7,9 +7,9 @@ targets:
 
 dependencies:
   apm:
-    - git: https://github.com/di-molto-mitaka/apm-modules
+    - git: https://github.com/di-molto-mitaka/apm-modules-public
       path: common
       ref: common-v0.0.1
-    - git: https://github.com/di-molto-mitaka/apm-modules
+    - git: https://github.com/di-molto-mitaka/apm-modules-public
       path: codex
       ref: codex-v0.0.1
