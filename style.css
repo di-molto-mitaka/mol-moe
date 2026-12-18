@@ -1,29 +1,14 @@
 :root {
-  color-scheme: light dark;
+  color-scheme: only light;
   font-family: system-ui, sans-serif;
-  --sky: #faf7ff;
-  --pink: #ffd6e9;
-  --blue: #cce7ff;
-  --violet: #dbcaff;
-  --ink: #322051;
-  --muted: #625278;
-  --star: #9166d2;
-  --line: #8555be38;
+  --sky: #fff;
+  --pink: #ffbfdf;
+  --blue: #a7e7ff;
+  --ink: #344963;
+  --muted: #52637a;
+  --star: #ff87be;
+  --line: #fff;
   --halo: #ffffffdb;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --sky: #100d21;
-    --pink: #542448;
-    --blue: #192f56;
-    --violet: #372469;
-    --ink: #faf6ff;
-    --muted: #d6c9ed;
-    --star: #d6b6ff;
-    --line: #d1b5ff40;
-    --halo: #62419a59;
-  }
 }
 
 body {
@@ -37,10 +22,12 @@ body {
   overflow-x: clip;
   color: var(--ink);
   background:
-    radial-gradient(ellipse at center, var(--halo), transparent 49%),
+    radial-gradient(ellipse at center, white 4%, var(--halo) 23%, transparent 59%),
     radial-gradient(ellipse at 8% 12%, var(--pink), transparent 52%),
     radial-gradient(ellipse at 92% 85%, var(--blue), transparent 55%),
-    linear-gradient(145deg, var(--sky) 45%, var(--violet));
+    radial-gradient(ellipse at 95% 0%, #caf3ff, transparent 49%),
+    radial-gradient(ellipse at 0% 100%, #ffdaec, transparent 53%),
+    var(--sky);
 }
 
 body::before {
@@ -48,7 +35,7 @@ body::before {
   position: absolute;
   inset: 0;
   z-index: -2;
-  opacity: .55;
+  opacity: .85;
   background:
     radial-gradient(circle, var(--star) 1px, transparent 1.6px) 0 0 / 173px 157px,
     radial-gradient(circle, white 1.4px, transparent 2px) 37px 11px / 239px 221px;
@@ -81,6 +68,8 @@ main::before, main::after {
 }
 
 main::after {
+  --star: #51caff;
+  --line: #80dafa;
   width: 87%;
   height: 123%;
   transform: translate(-50%, -50%) rotate(19deg);
@@ -90,7 +79,7 @@ main::after {
 img {
   width: clamp(5rem, 11vw, 6.75rem);
   height: auto;
-  filter: drop-shadow(0 12px 16px #54299442);
+  filter: hue-rotate(-65deg) saturate(1.3) brightness(1.38) drop-shadow(-6px 9px 12px #91deff99) drop-shadow(7px 5px 12px #ffb3d488);
 }
 
 h1 {
@@ -112,6 +101,7 @@ h1::before, h1::after {
 }
 
 h1::after {
+  color: #50c6ec;
   left: auto;
   right: 19%;
   top: 72%;
