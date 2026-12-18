@@ -76,10 +76,43 @@ main::after {
   opacity: .65;
 }
 
-img {
-  width: clamp(5rem, 11vw, 6.75rem);
-  height: auto;
-  filter: hue-rotate(-65deg) saturate(1.3) brightness(1.38) drop-shadow(-6px 9px 12px #91deff99) drop-shadow(7px 5px 12px #ffb3d488);
+.sky {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  overflow: hidden;
+  cursor: crosshair;
+  touch-action: pinch-zoom;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.sky:focus-visible {
+  outline: 3px solid #4086ac;
+  outline-offset: -4px;
+}
+
+.sky span {
+  position: absolute;
+  pointer-events: none;
+  translate: -50% -50%;
+}
+
+.ring {
+  width: 84px;
+  height: 84px;
+  border: 1px solid;
+  border-radius: 50%;
+  box-shadow: 0 0 6px currentColor, inset 0 0 5px currentColor;
+}
+
+.spark {
+  width: 18px;
+  height: 22px;
+  background: currentColor;
+  clip-path: polygon(50% 0, 62% 36%, 100% 50%, 62% 64%, 50% 100%, 38% 64%, 0 50%, 38% 36%);
 }
 
 h1 {
@@ -96,14 +129,14 @@ h1::before, h1::after {
   position: absolute;
   color: var(--star);
   font-size: 1.6rem;
-  left: 21%;
+  left: 12%;
   top: 23%;
 }
 
 h1::after {
   color: #50c6ec;
   left: auto;
-  right: 19%;
+  right: 12%;
   top: 72%;
   font-size: 1.1rem;
 }
@@ -118,7 +151,6 @@ p {
 @media (max-height: 540px) {
   main { padding: 1rem 0; }
   main::before, main::after { height: 95%; width: min(95%, 26rem); }
-  img { width: 4rem; }
   h1 { font-size: 3rem; }
-  h1::before, h1::after { top: 20%; }
+  h1::before, h1::after { top: 5%; }
 }
