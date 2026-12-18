@@ -1,0 +1,5 @@
+name: mol-moe
+version: 0.1.0
+description: mol.moe の開発・運用ルール
+targets:
+  - codex
